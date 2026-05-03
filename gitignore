@@ -1,0 +1,24 @@
+# Compiled binary
+sms
+sms.exe
+
+# Data file (generated at runtime)
+students.dat
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+out/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
